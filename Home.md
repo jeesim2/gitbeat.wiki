@@ -1,0 +1,1 @@
+ git log --since="2016-08-01" --before="2016-08-08" --pretty=format:"%h ||| %an |||  %ae |||  %ci |||  %s ||| %N"
